@@ -1,0 +1,63 @@
+{
+  "id": "demo-draft-001",
+  "duration": 8000000,
+  "materials": {
+    "videos": [
+      { "id": "vid-1", "path": "./assets/clip1.mp4" },
+      { "id": "vid-2", "path": "./assets/clip2-missing.mp4" }
+    ],
+    "audios": [
+      { "id": "aud-1", "path": "./assets/clip1.mp4" }
+    ],
+    "texts": [
+      {
+        "id": "txt-1",
+        "content": "这是一句超过十六个字并且会撞到抖音底部按钮的超长测试字幕"
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "track-video",
+      "type": "video",
+      "segments": [
+        {
+          "id": "vseg-1",
+          "material_id": "vid-1",
+          "target_timerange": { "start": 0, "duration": 4000000 },
+          "volume": 1.0
+        },
+        {
+          "id": "vseg-2",
+          "material_id": "vid-2",
+          "target_timerange": { "start": 3200000, "duration": 3500000 },
+          "volume": 1.0
+        }
+      ]
+    },
+    {
+      "id": "track-audio",
+      "type": "audio",
+      "segments": [
+        {
+          "id": "aseg-1",
+          "material_id": "aud-1",
+          "target_timerange": { "start": 0, "duration": 6000000 },
+          "volume": 2.4
+        }
+      ]
+    },
+    {
+      "id": "track-text",
+      "type": "text",
+      "segments": [
+        {
+          "id": "tseg-1",
+          "material_id": "txt-1",
+          "target_timerange": { "start": 500000, "duration": 3000000 },
+          "clip": { "transform": { "x": 0.0, "y": -0.88 } }
+        }
+      ]
+    }
+  ]
+}

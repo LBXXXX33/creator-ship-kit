@@ -1,0 +1,72 @@
+{
+  "platform": "xiaohongshu",
+  "displayName": "小红书 (Xiaohongshu)",
+  "titleMaxChars": 20,
+  "bodyRecommendedRange": [80, 600],
+  "hashtagCountRange": [3, 8],
+  "coverRatios": [
+    { "label": "3:4", "ratio": 0.75, "tolerance": 0.05 },
+    { "label": "1:1", "ratio": 1.0, "tolerance": 0.05 }
+  ],
+  "minCoverWidth": 720,
+  "aiDisclosureKeywords": ["AI生成", "AI合成", "AI辅助", "AIGC", "人工智能生成"],
+  "rules": [
+    {
+      "id": "XHS_AD_LAW_EXTREME",
+      "category": "advertising_law",
+      "severity": "error",
+      "patterns": ["国家级", "全网最低", "第一名", "最好用", "绝对", "100%有效", "包治", "根治", "神效"],
+      "reason": "触及广告法绝对化/医疗功效词，小红书笔记极易被限流或下架。",
+      "suggestion": "替换为个人体验表达（如“我近期用下来最顺手的”“个人实测”）。",
+      "replacements": {
+        "最好用": "我最常用",
+        "第一名": "很靠前",
+        "绝对": "基本",
+        "100%有效": "我实测有效",
+        "神效": "明显改善"
+      }
+    },
+    {
+      "id": "XHS_OFF_PLATFORM_REDIRECT",
+      "category": "off_platform_redirect",
+      "severity": "error",
+      "patterns": ["加微", "加V", "vx", "V信", "微信", "私信发你", "扫码进群", "某宝", "TB"],
+      "reason": "包含站外引流/暗语词汇，小红书会直接判违规限流。",
+      "suggestion": "删除导流词，改为“评论区聊聊”或使用小红书官方工具组件。",
+      "replacements": {
+        "加微": "评论区聊",
+        "加V": "评论区聊",
+        "vx": "评论区",
+        "V信": "评论区",
+        "私信发你": "整理在笔记里"
+      }
+    },
+    {
+      "id": "XHS_EXAGGERATED_CLAIMS",
+      "category": "exaggerated_claims",
+      "severity": "error",
+      "patterns": ["月入十万", "躺赚", "零成本暴富", "稳赚不赔", "必火"],
+      "reason": "夸大收益或结果承诺，容易触发社区规范拦截。",
+      "suggestion": "用真实步骤、耗时和适用前提替代收益承诺。",
+      "replacements": {
+        "躺赚": "省时间",
+        "必火": "更容易有反馈"
+      }
+    },
+    {
+      "id": "XHS_AI_CLICHE",
+      "category": "ai_cliche",
+      "severity": "warn",
+      "patterns": ["赋能", "闭环", "抓手", "总而言之", "值得注意的是", "综上所述", "不仅如此"],
+      "reason": "浓重 AI 腔，小红书用户对“不是X而是Y/总而言之”类结构非常敏感。",
+      "suggestion": "拆成 1-2 句口语化短句，保留个人视角。",
+      "replacements": {
+        "赋能": "帮上忙",
+        "闭环": "走通",
+        "总而言之": "总结一下",
+        "值得注意的是": "提醒一句",
+        "综上所述": "一句话总结"
+      }
+    }
+  ]
+}

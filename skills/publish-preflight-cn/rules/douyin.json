@@ -1,0 +1,72 @@
+{
+  "platform": "douyin",
+  "displayName": "抖音 (Douyin)",
+  "titleMaxChars": 30,
+  "bodyRecommendedRange": [40, 500],
+  "hashtagCountRange": [2, 5],
+  "coverRatios": [
+    { "label": "9:16", "ratio": 0.5625, "tolerance": 0.05 },
+    { "label": "3:4", "ratio": 0.75, "tolerance": 0.05 }
+  ],
+  "minCoverWidth": 720,
+  "aiDisclosureKeywords": ["AI生成", "AI合成", "人工智能生成", "由AI辅助", "AIGC"],
+  "rules": [
+    {
+      "id": "DY_AD_LAW_EXTREME",
+      "category": "advertising_law",
+      "severity": "error",
+      "patterns": ["国家级", "世界级", "最高级", "第一", "唯一", "绝对", "100%有效", "包治", "根治", "永久"],
+      "reason": "疑似触犯广告法极限词/绝对化用语，抖音审核极易限流或拒审。",
+      "suggestion": "改为客观描述或限定条件（如“实测有效”“个人常用”“同价位表现突出”）。",
+      "replacements": {
+        "第一": "头部",
+        "唯一": "少见",
+        "绝对": "大概率",
+        "100%有效": "实测有效",
+        "永久": "长期"
+      }
+    },
+    {
+      "id": "DY_OFF_PLATFORM_REDIRECT",
+      "category": "off_platform_redirect",
+      "severity": "error",
+      "patterns": ["加微", "加V", "vx", "V信", "微信", "扫码进群", "私信领", "点击链接购买", "站外"],
+      "reason": "包含站外导流敏感词，抖音对诱导加微/私信导流风控极严。",
+      "suggestion": "移除站外联系方式，改用评论区互动或平台合规组件。",
+      "replacements": {
+        "加微": "评论区交流",
+        "加V": "评论区交流",
+        "vx": "评论区",
+        "V信": "评论区",
+        "私信领": "评论区自取"
+      }
+    },
+    {
+      "id": "DY_EXAGGERATED_CLAIMS",
+      "category": "exaggerated_claims",
+      "severity": "error",
+      "patterns": ["月入十万", "躺赚", "零风险", "稳赚不赔", "一夜暴富", "包过"],
+      "reason": "包含夸大收益或虚假承诺用语，易触发虚假宣传判定。",
+      "suggestion": "改为具体过程拆解与真实边界说明，不承诺收益结果。",
+      "replacements": {
+        "躺赚": "提升效率",
+        "零风险": "低门槛",
+        "稳赚不赔": "更稳妥"
+      }
+    },
+    {
+      "id": "DY_AI_CLICHE",
+      "category": "ai_cliche",
+      "severity": "warn",
+      "patterns": ["赋能", "闭环", "抓手", "总而言之", "值得注意的是", "不可或缺", "显而易见"],
+      "reason": "高频 AI 模板腔词汇，口播或文案中出现会降低真实感与完播率。",
+      "suggestion": "换成大白话短句，直接说具体动作和结果。",
+      "replacements": {
+        "赋能": "帮到",
+        "闭环": "跑通流程",
+        "总而言之": "说白了",
+        "值得注意的是": "注意一点"
+      }
+    }
+  ]
+}

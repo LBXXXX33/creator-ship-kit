@@ -1,0 +1,42 @@
+{
+  "douyin_vertical": {
+    "label": "抖音竖屏 (9:16)",
+    "width": 1080,
+    "height": 1920,
+    "ratioLabel": "9:16",
+    "safeZone": { "topPct": 12, "bottomPct": 24, "leftPct": 5, "rightPct": 15 },
+    "ext": "mp4"
+  },
+  "xhs_carousel": {
+    "label": "小红书图文 (3:4)",
+    "width": 1080,
+    "height": 1440,
+    "ratioLabel": "3:4",
+    "safeZone": { "topPct": 8, "bottomPct": 14, "leftPct": 5, "rightPct": 5 },
+    "ext": "png"
+  },
+  "wechat_cover": {
+    "label": "公众号首图 (2.35:1)",
+    "width": 900,
+    "height": 383,
+    "ratioLabel": "2.35:1",
+    "safeZone": { "topPct": 6, "bottomPct": 6, "leftPct": 6, "rightPct": 6 },
+    "ext": "png"
+  },
+  "bilibili_landscape": {
+    "label": "B站横屏 (16:9)",
+    "width": 1920,
+    "height": 1080,
+    "ratioLabel": "16:9",
+    "safeZone": { "topPct": 6, "bottomPct": 12, "leftPct": 5, "rightPct": 5 },
+    "ext": "mp4"
+  },
+  "square_card": {
+    "label": "通用方图 (1:1)",
+    "width": 1080,
+    "height": 1080,
+    "ratioLabel": "1:1",
+    "safeZone": { "topPct": 8, "bottomPct": 8, "leftPct": 8, "rightPct": 8 },
+    "ext": "png"
+  }
+}

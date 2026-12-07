@@ -1,0 +1,11 @@
+{
+  "slug": "ai-workflow-ep01",
+  "master": "./master-cover.png",
+  "targets": [
+    "douyin_vertical",
+    "xhs_carousel",
+    "wechat_cover",
+    "bilibili_landscape",
+    "square_card"
+  ]
+}

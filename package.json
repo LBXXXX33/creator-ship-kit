@@ -1,0 +1,33 @@
+{
+  "name": "creator-ship-kit",
+  "version": "0.1.0",
+  "description": "Pre-publish QA, JianYing draft doctor, and multi-platform delivery matrix for AI creators — zero API keys, zero dependencies, deterministic local execution.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/LBXXXX33/creator-ship-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LBXXXX33/creator-ship-kit.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "creator-ship-kit": "./bin/creator-ship-kit.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "doctor": "node bin/creator-ship-kit.mjs doctor",
+    "demo": "node bin/creator-ship-kit.mjs demo"
+  },
+  "keywords": [
+    "agent-skills",
+    "ai-creator",
+    "douyin",
+    "xiaohongshu",
+    "jianying",
+    "capcut",
+    "preflight",
+    "ffmpeg"
+  ]
+}
