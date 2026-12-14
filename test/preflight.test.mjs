@@ -49,3 +49,15 @@ test('publish-preflight-cn detects compliance, AI disclosure, SRT, and cover iss
   assert.ok(report.issues.some((i) => i.code === 'COVER_RATIO_MISMATCH'));
   assert.ok(report.diffs.length > 0);
 });
+
+test('publish-preflight-cn blocks verified Xiaohongshu OCR/copy redirect phrases', () => {
+  const report = runPreflight({
+    platform: 'xiaohongshu',
+    title: '距圣诞12天3D星空圣诞树',
+    text: '发名字+照片 我帮你做好，生成微信直开专属链接。',
+    hashtags: ['#圣诞树', '#3D粒子', '#氛围感'],
+    aiGenerated: false
+  });
+  assert.equal(report.verdict, 'BLOCK');
+  assert.ok(report.issues.some((i) => i.code === 'XHS_OFF_PLATFORM_REDIRECT'));
+});

@@ -30,7 +30,7 @@
       "id": "XHS_OFF_PLATFORM_REDIRECT",
       "category": "off_platform_redirect",
       "severity": "error",
-      "patterns": ["加微", "加V", "vx", "V信", "微信", "私信发你", "扫码进群", "某宝", "TB"],
+      "patterns": ["加微", "加V", "vx", "V信", "微信", "微信直开", "专属链接", "发名字", "发照片", "帮你做好", "我帮你做", "私信发你", "扫码进群", "某宝", "TB"],
       "reason": "包含站外引流/暗语词汇，小红书会直接判违规限流。",
       "suggestion": "删除导流词，改为“评论区聊聊”或使用小红书官方工具组件。",
       "replacements": {
